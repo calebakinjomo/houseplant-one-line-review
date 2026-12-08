@@ -8,4 +8,4 @@ Entry for the make.fun bounty [Your Houseplant's One-Line Review of You](https:/
 
 `main.ts` writes a single line — the performance review my houseplant would
 write about me as a caretaker, in the plant's own voice — to
-`/output/entry.txt` (156 characters, no trailing newline).
+`/output/entry.txt` (172 characters, no trailing newline).
